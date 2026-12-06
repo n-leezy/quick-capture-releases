@@ -1,0 +1,31 @@
+{
+  "version": "0.4.0",
+  "notes": "Release v0.4.0",
+  "pub_date": "2026-12-06T11:07:20.945Z",
+  "platforms": {
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcDFXa0VDL045RC9mNzNPVjRoUWFCV3pXMnFuWkU2VmF2Q0wrd1Bsa2hFQTlGYyt5cDhYSHdkcFMya2tTR2lQT2I0eFlFYVhlNm9ySUVmNjNRMTR2bkxZNlZxbzBtUVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ1ODkxCWZpbGU6UXVpY2sgQ2FwdHVyZV8wLjQuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuNC4wCnpIbFp0N0g1RGIxQmhwYkx1U3BTc0ptWS9HempRNXRqd091VXFSdzVQZCtwRHhmN3kzVEhGTnlYSWlGZ2FielROWDlVbEw3cUdjSGJlNFFzQUJUMUFnPT0K",
+      "url": "https://raw.githubusercontent.com/n-leezy/quick-capture-releases/latest/Quick.Capture_0.4.0_amd64.AppImage"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcDFXa0VDL045RDA4REY4c2NidTF1R0E4eEZRRUV3QWxkMlZqYUpuTHFaWWY3U0lZcEtUYXJHSlMvaEJVZEN3ZExwUmVqK1Jpb2wva3pHS3FmNUlDWGw1a0tSY2xGN3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ1ODkxCWZpbGU6UXVpY2sgQ2FwdHVyZV8wLjQuMF9hbWQ2NC5kZWIJdmVyc2lvbjowLjQuMAo0cDZ1Qm1GM2NTMkdmTk0yd2kwc0NoUzJhS1NJcHhqSzBPam1vNS83SVBscTk3UkkrSkVOdmRWMGRMeGNiWkVpVW1adGRFZ29xMVZiQzFWWFEzQ01DQT09Cg==",
+      "url": "https://raw.githubusercontent.com/n-leezy/quick-capture-releases/latest/Quick.Capture_0.4.0_amd64.deb"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcDFXa0VDL045RDMxYmhtYTkyWGUydUt0RGJWYXRDUjRiU3FONUVtcTBvZXpHRXUvRGlYZnVJb1pwaGJzV0F1RXZQTnY2dFNKVkVFSnRPaURzVnBKMmJqQ21IV1B6VncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU1MTQyCWZpbGU6UXVpY2sgQ2FwdHVyZV8wLjQuMF9hYXJjaDY0LmFwcC50YXIuZ3oKU3ZlT2FEVzZ6RTVpbldiSjNITnZMTmFBSmIyWlZmejVydytWMDhGZTZYQkV2QnFJREY0UFBXeUp5TE9qeGlzOFdlUjErc0FueEpqZXBWdWYwWk9NQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/n-leezy/quick-capture-releases/latest/Quick.Capture_0.4.0_aarch64.app.tar.gz"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcDFXa0VDL045RHpob0xOL3czRTl1VzZiS1FnNXVxZlFLSFExdisvbUJCNStiU2MveFUvWENoUUsxa1NyU1dBc3pIVmhlQ2x5YXBCdDFOQnpCc0NQa3NiS2txRFExQlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ2MDMwCWZpbGU6UXVpY2sgQ2FwdHVyZV8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKcUptczJNcGY0YXpyejBxblFSTGpoRXJMc3UyR09GNTJZZ0FPYTRseW1POC9ESDBUN2JCWHNoamhZSy9qNlNMWWxzSE9GcXNUc1k4VEhjUHNaazhXRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/n-leezy/quick-capture-releases/latest/Quick.Capture_0.4.0_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcDFXa0VDL045RDMxYmhtYTkyWGUydUt0RGJWYXRDUjRiU3FONUVtcTBvZXpHRXUvRGlYZnVJb1pwaGJzV0F1RXZQTnY2dFNKVkVFSnRPaURzVnBKMmJqQ21IV1B6VncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU1MTQyCWZpbGU6UXVpY2sgQ2FwdHVyZV8wLjQuMF9hYXJjaDY0LmFwcC50YXIuZ3oKU3ZlT2FEVzZ6RTVpbldiSjNITnZMTmFBSmIyWlZmejVydytWMDhGZTZYQkV2QnFJREY0UFBXeUp5TE9qeGlzOFdlUjErc0FueEpqZXBWdWYwWk9NQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/n-leezy/quick-capture-releases/latest/Quick.Capture_0.4.0_aarch64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTcDFXa0VDL045RHpob0xOL3czRTl1VzZiS1FnNXVxZlFLSFExdisvbUJCNStiU2MveFUvWENoUUsxa1NyU1dBc3pIVmhlQ2x5YXBCdDFOQnpCc0NQa3NiS2txRFExQlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ2MDMwCWZpbGU6UXVpY2sgQ2FwdHVyZV8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKcUptczJNcGY0YXpyejBxblFSTGpoRXJMc3UyR09GNTJZZ0FPYTRseW1POC9ESDBUN2JCWHNoamhZSy9qNlNMWWxzSE9GcXNUc1k4VEhjUHNaazhXRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/n-leezy/quick-capture-releases/latest/Quick.Capture_0.4.0_x64-setup.exe"
+    }
+  }
+}
